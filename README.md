@@ -33,17 +33,22 @@ Biblioteca técnica offline desenvolvida em Python e SQLite. Permite importar do
 
 Aplicativo desktop voltado a profissionais de marcenaria. O repositório reúne as versões disponíveis para instalação.
 
-## Tecnologias e competências técnicas
+## Tecnologias e Competências Técnicas
 
-| Área | Tecnologias e práticas |
+Meu trabalho é orientado ao desenvolvimento de soluções digitais seguras, escaláveis e de alto desempenho, com foco em arquitetura de software, qualidade de código, automação de processos e segurança da informação.
+
+| Área de especialização | Tecnologias, ferramentas e conhecimentos |
 | --- | --- |
-| Linguagens de programação | Python, JavaScript, TypeScript e C |
-| Front-end | HTML, CSS, React, Next.js e Tailwind CSS |
-| Back-end | Desenvolvimento e integração de APIs REST |
-| Bancos de dados | PostgreSQL e SQLite |
-| Nuvem e infraestrutura | AWS Lambda, Amazon API Gateway e Docker |
-| Versionamento e qualidade | Git, GitHub, testes automatizados e integração contínua (CI) |
-| Segurança de aplicações | Autenticação com JWT, controle de acesso por função (RBAC) e políticas de segurança por linha (RLS) |
+| **Linguagens de programação** | Python, JavaScript, TypeScript e C |
+| **Desenvolvimento Web** | HTML5, CSS3 e design responsivo |
+| **Desenvolvimento Front-end** | React, Next.js e Tailwind CSS |
+| **Desenvolvimento Back-end** | Desenvolvimento e integração de APIs REST |
+| **Banco de dados** | PostgreSQL, SQLite e modelagem de dados relacionais |
+| **Computação em Nuvem** | AWS Lambda, Amazon API Gateway e arquitetura Serverless |
+| **Infraestrutura e DevOps** | Docker, conteinerização e integração contínua (CI) |
+| **Versionamento de código** | Git e GitHub |
+| **Qualidade de Software** | Testes automatizados e boas práticas de desenvolvimento |
+| **Cibersegurança** | Autenticação JWT, controle de acesso baseado em funções (RBAC), Row-Level Security (RLS) e proteção de dados |
 
 ## Desenvolvimento web
 
@@ -55,11 +60,15 @@ Na **Griffon Tech**, desenvolvo sites institucionais com atenção à navegaçã
 
 Meu [portfólio pessoal](https://github.com/FernandoPeralta199x/Portportfolio-fernando-peralta) é um projeto acadêmico desenvolvido em HTML, CSS e JavaScript.
 
-## Áreas de estudo
+## Áreas de Interesse e Aprimoramento
 
-- **Arquitetura de software e cibersegurança** — organização de sistemas, controle de acesso e proteção de dados.
-- **Inteligência artificial e automação** — integração de ferramentas para reduzir tarefas manuais em processos empresariais.
-- **Design de interfaces (UI/UX)** — acessibilidade, usabilidade e clareza na apresentação de informações.
+- Engenharia e Arquitetura de Software
+- Inteligência Artificial e Automação de Processos
+- Cibersegurança e Segurança da Informação
+- Engenharia Reversa e Análise de Software
+- Desenvolvimento de Aplicações Full Stack
+- Computação em Nuvem e DevSecOps
+- Design de Interfaces e Experiência do Usuário (UI/UX)
 
 ---
 
