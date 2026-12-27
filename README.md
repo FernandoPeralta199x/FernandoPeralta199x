@@ -58,7 +58,7 @@ Na **Griffon Tech**, desenvolvo sites institucionais com atenção à navegaçã
 - [IN9VAR Móveis Sob Medida](https://in9varmoveis.com.br/) — apresentação de ambientes e móveis sob medida.
 - [Arbela Mídia](https://github.com/FernandoPeralta199x/Site---arbela.midia-) — repositório do site institucional responsivo.
 
-Meu [portfólio pessoal](https://github.com/FernandoPeralta199x/Portportfolio-fernando-peralta) é um projeto acadêmico desenvolvido em HTML, CSS e JavaScript.
+Meu [portfólio pessoal](https://fernandoperalta199x.github.io/Portportfolio-fernando-peralta/) é um projeto acadêmico desenvolvido em HTML, CSS e JavaScript.
 
 ## Áreas de Interesse e Aprimoramento
 
